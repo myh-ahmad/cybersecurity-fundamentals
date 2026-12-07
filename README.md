@@ -19,6 +19,7 @@ Whether you are beginning your cybersecurity journey or strengthening your exist
 
 This repository covers multiple areas of cybersecurity, organized into dedicated sections for clarity and progressive learning.
 
+---
 | Domain | Coverage |
 |---|---|
 | Security Fundamentals | CIA Triad, security principles, threats, vulnerabilities, and risk management |
@@ -32,6 +33,7 @@ This repository covers multiple areas of cybersecurity, organized into dedicated
 
 > **Note:** The repository will evolve as new topics, documentation, and practical exercises are developed.
 
+---
 ## Documentation Approach
 
 Each topic is documented with an emphasis on technical accuracy, conceptual understanding, and practical relevance.
@@ -45,6 +47,7 @@ Depending on the subject, documentation may include:
 - **Diagrams and Visualizations:** Supporting illustrations to explain complex mechanisms.
 - **References and Resources:** Official documentation, technical publications, and further reading.
 
+---
 ## Practical Labs & Experiments
 
 Practical implementation is an important part of developing cybersecurity expertise.
@@ -62,6 +65,7 @@ These may include:
 
 Each lab aims to document its objective, environment, methodology, implementation, observations, and results where applicable.
 
+---
 ## Intended Audience
 
 This repository is intended for:
@@ -72,7 +76,7 @@ This repository is intended for:
 - Cybersecurity enthusiasts interested in technical documentation and practical learning.
 - Individuals preparing for further study in defensive security, penetration testing, and security operations.
 
-
+---
 ## Repository Structure
 
 The repository is organized into dedicated directories, with each directory focusing on a particular cybersecurity domain.
@@ -83,9 +87,10 @@ Refer to the directory structure and individual section README files to navigate
 
 
 
-[cysec-grid-particles.html](https://github.com/user-attachments/files/35999148/cysec-fundamentals.html)
 
+[cysec-fundamentals.html](https://github.com/user-attachments/files/36000180/cysec-fundamentals.html)
 
+---
 
 ## Contributions & Improvements
 
